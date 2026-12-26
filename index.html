@@ -111,6 +111,16 @@ article a:not(.button){color:var(--accent-dark);font-weight:bold;font-size:14px;
 .work .stack span{padding:3px 8px;background:#f5f8f5;color:#425e52}
 .work .stack+a{margin-top:20px}
 @media(max-width:400px){.greeting h1{font-size:9.5vw}.greeting img{width:20vw}}
+</style><style>
+#proyectos{padding:36px 0;border:none}.work article{overflow:hidden;padding:0 21px 22px}
+.shot{width:calc(100% + 42px);margin:0 -21px 20px;display:block;aspect-ratio:1.6;object-fit:cover;border-bottom:1px solid var(--line)}
+.work h3{line-height:1.15}#proyectos .sectionhead{margin-bottom:24px}.work p{line-height:1.6}
+@media(max-width:830px){#proyectos{padding:24px 0}.work{max-width:470px;margin:auto}#proyectos .sectionhead{max-width:470px;margin:0 auto 20px}.work article{padding-bottom:20px}}
+ .work{grid-template-columns:repeat(2,minmax(0,1fr))}
+.work article:first-child{grid-column:1/-1;padding:22px;display:grid;grid-template-columns:1.3fr 1fr;gap:8px 30px;background:#f1f5f1}
+.work article:first-child p{margin:0}.work article:first-child .stack{grid-column:2;grid-row:1/3;margin:auto 0}
+.work a:after{content:'';display:inline-block;width:7px;height:7px;border-right:1.5px solid;border-top:1.5px solid;margin:0 0 2px 7px;background:linear-gradient(135deg,transparent 44%,currentColor 46%,currentColor 57%,transparent 60%)}
+@media(max-width:830px){.work{grid-template-columns:1fr}.work article:first-child{display:flex;gap:12px}.work article:first-child .stack{margin:6px 0 0}}
 </style></head>
 <body>
   <header class="top"><nav class="wrap nav" aria-label="Navegación principal"><a href="#inicio" class="logo">Uziel Romano<span class="dot">.</span></a></nav></header>
@@ -147,16 +157,16 @@ article a:not(.button){color:var(--accent-dark);font-weight:bold;font-size:14px;
 <section class="section" id="proyectos"><div class="wrap">
 <div class="sectionhead"><h2>Mis proyectos.</h2></div>
 <div class="work">
-<article><h3>Crash Solution</h3><p>Aplicación para talleres de carrocería. Permite registrar vehículos, documentar daños con fotos de cada pieza y preparar presupuestos para enviar por WhatsApp.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>jsPDF</span></div></div></article>
-<article><h3>Roll &amp; Go</h3><p>Menú digital para un local gastronómico. Los clientes eligen platos, revisan las cantidades en el carrito y envían su pedido al local por WhatsApp.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span></div></div><a aria-label="Visitar web de Roll &amp; Go" href="https://rollandgo.com.ar" target="_blank" rel="noopener noreferrer">Visitar web ↗</a></article>
-<article><h3>Algas</h3><p>Catálogo de indumentaria. Los clientes pueden recorrer las prendas, agregar productos al carrito y enviar la selección completa por WhatsApp para coordinar la compra.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vite</span></div></div><a aria-label="Visitar web de Algas" href="https://uziel562728.github.io/algas-catalogo/" target="_blank" rel="noopener noreferrer">Visitar web ↗</a></article>
+<article><h3>Crash Solution</h3><p>Aplicación para talleres de vehículos. Permite registrar cada ingreso, documentar daños con fotos de cada pieza y preparar presupuestos para enviar por WhatsApp.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>jsPDF</span></div></div></article>
+<article><img class="shot" alt="Captura de Roll &amp; Go" src="roll-go.jpg"><h3>Roll &amp; Go</h3><p>Menú digital para un local gastronómico. Los clientes eligen platos, revisan las cantidades en el carrito y envían su pedido al local por WhatsApp.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span></div></div><a aria-label="Visitar web de Roll &amp; Go" href="https://rollandgo.com.ar" target="_blank" rel="noopener noreferrer">Visitar web</a></article>
+<article><img class="shot" alt="Captura de Algas" src="algas.jpg"><h3>Algas</h3><p>Catálogo de indumentaria. Los clientes pueden recorrer las prendas, agregar productos al carrito y enviar la selección completa por WhatsApp para coordinar la compra.</p><div class="stack"><strong>Tecnologías del proyecto</strong><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vite</span></div></div><a aria-label="Visitar web de Algas" href="https://uziel562728.github.io/algas-catalogo/" target="_blank" rel="noopener noreferrer">Visitar web</a></article>
 </div></div></section>
 <section class="section" id="curriculum"><div class="wrap">
 <div class="sectionhead"><h2>Documentación.</h2></div>
 <div class="docs">
 <article><h3>Currículum vitae</h3><p>Actualizado en diciembre de 2026</p>
-<a class="button" href="curriculum-uziel-romano.pdf?v=20261226c" download="CV-Sion-Uziel-Romano-2026.pdf">Descargar CV ↓</a>
-<img src="curriculum-vista.jpg?v=20261226c" alt="Vista previa del currículum de Sion Uziel Romano">
+<a class="button" href="curriculum-uziel-romano.pdf?v=20261226d" download="CV-Sion-Uziel-Romano-2026.pdf">Descargar CV ↓</a>
+<img src="curriculum-vista.jpg?v=20261226d" alt="Vista previa del currículum de Sion Uziel Romano">
 </article>
 <article><h3>Constancia de título en trámite</h3><p>ORT · Duplicado sin DNI · Válido por 90 días desde el 21/12/2026</p>
 <a class="button" href="constancia-duplicado.pdf" download="Constancia-ORT-Duplicado.pdf">Descargar duplicado ↓</a>
